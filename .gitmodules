@@ -1,0 +1,6 @@
+[submodule "win10sur"]
+	path = win10sur
+	url = https://github.com/linuxthemes/win10sur
+[submodule "win10sur-dark"]
+	path = win10sur-dark
+	url = https://github.com/linuxthemes/win10sur-dark
